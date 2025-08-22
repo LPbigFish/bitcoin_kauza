@@ -43,9 +43,9 @@ fn main() -> Result<(), Box<dyn Error>> {
         *balance > 46800000000 && *balance < 47000000000
     }).collect::<Vec<(String, u64)>>();
 
-    println!("The address of our Czech Ministry of the Interior is:");
+    println!("The address of our Czech Ministry is:");
     for (address, balance) in &filter {
-        println!("Address: {}, Balance: {}", address, balance);
+        println!("Address: {}, Balance change: {}", address, balance);
     }
 
     Ok(())
